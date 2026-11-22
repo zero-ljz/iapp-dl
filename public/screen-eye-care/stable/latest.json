@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "1.0.0 正式版（macOS）\n• 支持 Apple Silicon / Intel 通用安装包。\n• 提供色温、软件亮度、兼容显示器硬件亮度调节与自动计划。\n• 支持智能休息提醒、全屏休息、专注模式与临时密码锁定。\n• 提供菜单栏快捷面板、中英双语和深浅主题。\n• 支持签名验证的应用内更新。\n",
-  "pub_date": "2026-11-18T12:22:31.067Z",
+  "version": "1.0.1",
+  "notes": "- 修复短暂加载失败后主窗口或休息提醒可能停留在空白页面的问题。\n- 修复 macOS 快捷面板滚动和窗口未激活时的鼠标交互问题。\n- 优化快捷面板默认设置与全屏休息提醒布局。\n",
+  "pub_date": "2026-11-22T09:00:42Z",
   "platforms": {
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUb015c1IxNVA3b0Jkelg5ai9FeHBldzVTS3ZXNElEOEo1OW9KWTl1a28zR0NBdGZGR1hRQUsxK09rTkYxV1JZYXV0U2FWLzlzK2lOclhPV0FnMU9mclpyZzRyait0WlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDA0MDkyCWZpbGU6U2NyZWVuRXllQ2FyZS0xLjAuMC1tYWNvcy11bml2ZXJzYWwuYXBwLnRhci5negpiZHh4YXRFUm5panVzc3RpMUZjeWRORXNBOTVBNVd0NThVVytNaVhpYTBtcGVMdERHaE8zVGRKdnhOM3ZOaE1PL21FNDVMaEhhZE5WVkFrQkkzNEFEUT09Cg==",
-      "url": "https://dl.iapp.run/screen-eye-care/releases/1.0.0/ScreenEyeCare-1.0.0-macos-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUb015c1IxNVA3b0V3ZzBxTFRuT29vWW1DVWN5OEdzS083eUUxNWtOT0tvcjVucm43TzJyOFZzRjJma2FrVjg5NjVJeGIwdFBidFZSQWYwWmtrUU1sSkgvZWZwMGZITWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzM3OTgzCWZpbGU6U2NyZWVuRXllQ2FyZS0xLjAuMS1tYWNvcy11bml2ZXJzYWwuYXBwLnRhci5negpMczI0S3NqMml3QWRpQ1Vhc1U0ZXp5VzBTT0xsVHFETmRBR1lJOHFOVVh5NWQvVkpaUlpqeU55ZXpvYnc4aHJ6a0xOVTZoSERZRExSR2g3OGtHYWhCdz09Cg==",
+      "url": "https://dl.iapp.run/screen-eye-care/releases/1.0.1/ScreenEyeCare-1.0.1-macos-universal.app.tar.gz"
     }
   }
 }
